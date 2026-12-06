@@ -1,0 +1,163 @@
+.page {
+  padding-bottom: 3rem;
+}
+
+.hero {
+  padding: 2.5rem 0 2rem;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: clamp(2.2rem, 5vw, 3.4rem);
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  line-height: 1.05;
+  color: var(--ink);
+}
+
+.updated {
+  margin-top: 0.75rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--accent-deep);
+}
+
+.intro {
+  margin-top: 1.1rem;
+  max-width: 62ch;
+  font-size: clamp(1rem, 1.8vw, 1.12rem);
+  line-height: 1.65;
+  color: var(--ink-muted);
+}
+
+.layout {
+  display: grid;
+  gap: 1.5rem;
+  align-items: start;
+  margin-bottom: 3rem;
+}
+
+.toc {
+  border-radius: var(--radius-md);
+  padding: 1.25rem 1.35rem;
+}
+
+.tocTitle {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 0.75rem;
+}
+
+.toc ol {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 0.45rem;
+}
+
+.toc ol a {
+  font-size: 0.92rem;
+  color: var(--ink-muted);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.toc ol a:hover,
+.toc ol a:focus-visible {
+  color: var(--accent-deep);
+}
+
+.other {
+  display: inline-block;
+  margin-top: 1.1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--glass-border-soft);
+  width: 100%;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--accent-deep);
+  text-decoration: none;
+}
+
+.article {
+  border-radius: var(--radius-lg);
+  padding: clamp(1.5rem, 4vw, 2.75rem);
+}
+
+.section {
+  scroll-margin-top: 110px;
+}
+
+.section + .section {
+  margin-top: 2.25rem;
+  padding-top: 2.25rem;
+  border-top: 1px solid var(--glass-border-soft);
+}
+
+.heading {
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.2rem, 2.4vw, 1.5rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  margin-bottom: 0.9rem;
+}
+
+.num {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.para,
+.list {
+  color: var(--ink-muted);
+  line-height: 1.75;
+  font-size: 1rem;
+  max-width: 70ch;
+}
+
+.para + .para,
+.list + .para {
+  margin-top: 0.85rem;
+}
+
+.list {
+  margin: 0.6rem 0 0.9rem;
+  padding-left: 1.25rem;
+}
+
+.list li + li {
+  margin-top: 0.3rem;
+}
+
+.list li::marker {
+  color: var(--accent);
+}
+
+.inline {
+  color: var(--accent-deep);
+  font-weight: 600;
+}
+
+.cta {
+  margin-top: 1.25rem;
+}
+
+@media (min-width: 900px) {
+  .layout {
+    grid-template-columns: 260px minmax(0, 1fr);
+  }
+
+  .toc {
+    position: sticky;
+    top: 100px;
+  }
+}

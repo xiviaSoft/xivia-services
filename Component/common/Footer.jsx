@@ -89,6 +89,10 @@ export default function Footer() {
 
         <div className={styles.bottom}>
           <p>© XiviaSoft {new Date().getFullYear()} · All rights reserved</p>
+          <div className={styles.legal}>
+            <a href="/privacy">Privacy Policy</a>
+            <a href="/terms">Terms of Service</a>
+          </div>
           <div className={styles.socials}>
             <a className={styles.social} href="#" aria-label="Facebook">
               <Facebook fontSize="small" />

@@ -106,3 +106,20 @@
     grid-template-columns: 1.3fr 0.7fr 1fr;
   }
 }
+
+.legal {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.1rem;
+}
+
+.legal a {
+  color: var(--ink-muted);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.legal a:hover,
+.legal a:focus-visible {
+  color: var(--accent-deep);
+}
